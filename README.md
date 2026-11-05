@@ -169,8 +169,8 @@ Reports are written to `.local/validation-<profile>.json`.
 The [GitHub Actions workflow](.github/workflows/ci.yml) runs unit tests,
 Nextflow lint with no warnings, stub checks, and full native and Docker
 prediction parity tests.
-Stub runs (`nextflow run . -profile test -stub-run`) only check workflow structure;
-their `*.stub.txt` files contain no prediction scores.
+Stub runs (`nextflow run . -profile test -stub-run`) only check workflow structure.
+The generated `*.stub.txt` files contain no prediction scores.
 
 Parity with the predictor website remains unverified. Executable parity checks
 are independent of website availability and are not a test of biological accuracy.
@@ -182,11 +182,11 @@ running development checks from the command line.
 
 ## Licensing and repository contents
 
-The bundled source and parameter files retain their historical academic
-license in [`anchor/LICENSE`](anchor/LICENSE). Their license terms still apply;
-bundling does not change them. Publication of these files must be authorized by
-the rights holder. Licensing of the laboratory's wrapper code is a separate decision;
-a wrapper `LICENSE` file has not been added.
+The bundled ANCHOR source and parameter files are covered by the academic
+license in [`anchor/LICENSE`](anchor/LICENSE). Bundling does not change the license
+terms. Publication of these files must be authorized by the rights holder.
+Licensing of the laboratory's wrapper code is a separate decision; a wrapper
+`LICENSE` file has not been added.
 
 The repository includes source, parameter files, provenance metadata, documentation
 and test inputs. Compiled executables, downloaded archives, local installations,
