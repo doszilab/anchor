@@ -1,0 +1,14 @@
+{
+  "tool": "anchor",
+  "version": "1.0",
+  "generation": "original",
+  "source_url": "http://anchor.elte.hu/ANCHOR.tar.gz",
+  "archive_sha256": "e67368cb9c304b2469858200088d9a4b61a4b8e114586e251e418860b984c44b",
+  "sha256": {
+    "anchor.c": "d8c0527a89ee024319b846e5a25f0ff691499a5f9638a49afe3bcbd0d0c8bf22",
+    "anchordata": "16ac796f0ca01db326a88b1860c290b8dd37c91560af4fb29d4dfcab10dc9a63",
+    "README": "95c9f7351beaf5fc993cf793e25d616c4a153b285928ba64659e336ca36bceab",
+    "LICENSE": "a667d70980eea0084f946bb3cb1cb1032c84da30d039afd532842485575c5ed1",
+    "p27.seq": "bbfaf7b37a0165bc1d67b65b9f48bd2d4a09c3de29be9792fd16969397a8ae4e"
+  }
+}
